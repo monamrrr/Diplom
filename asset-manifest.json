@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Diplom/static/css/main.f855e6bc.css",
+    "main.js": "/Diplom/static/js/main.45fc9291.js",
+    "static/js/453.475725da.chunk.js": "/Diplom/static/js/453.475725da.chunk.js",
+    "static/media/logo.svg": "/Diplom/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/Diplom/index.html",
+    "main.f855e6bc.css.map": "/Diplom/static/css/main.f855e6bc.css.map",
+    "main.45fc9291.js.map": "/Diplom/static/js/main.45fc9291.js.map",
+    "453.475725da.chunk.js.map": "/Diplom/static/js/453.475725da.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.45fc9291.js"
+  ]
+}
